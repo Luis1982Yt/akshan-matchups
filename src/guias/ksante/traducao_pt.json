@@ -772,20 +772,12 @@
 "Items to avoid": "Itens a evitar",
 "K'Sante does not need the wave clear, as well as low resists": "O K'Sante não precisa de limpeza de wave nem de pouca resistência",
 "Any item that gives Attack damage = not optimal\n\n (K'Sante has no AD or AP scalings)": "Qualquer item que dê dano de ataque = não é o ideal\n\n(O K'Sante não tem escalonamento de AD nem de AP)",
-"Names will have each Champions wiki linked. (Check them for ability cooldowns.) Difficulties will be displayed next to the names.": "Os nomes têm o link para o wiki de cada campeão. (Veja lá as recargas das habilidades.) As dificuldades aparecem ao lado dos nomes.",
 "Take the mentioned Runes": "Pegue as runas citadas",
 "Runes seperated by a \"/\" are preference or situational choices you can make": "Runas separadas por \"/\" são escolhas de preferência ou de situação",
 "Runes seperated by a \">\" means one option is better than the other, but both options are viable": "Runas separadas por \">\" querem dizer que uma opção é melhor que a outra, mas as duas são viáveis",
 "Preference option (Check Rune Setup for more)": "Opção de preferência (veja a configuração de runas para mais)",
 "Good against that Matchup but depend on the enemy comp and what items you want to build that game.": "Bom contra essa matchup, mas depende da composição inimiga e de quais itens você quer fazer naquele jogo.",
-"Alternative build order/option. You find Additional Information on the related matchup.": "Ordem/opção de build alternativa. Há mais informações na matchup correspondente.",
-"Scores · Relative Difficulty": "Notas · Dificuldade relativa",
-"10 - 8: Very Enemy favored": "10 - 8: muito a favor do inimigo",
-"7.9 - 6: Enemy favored": "7,9 - 6: a favor do inimigo",
-"5.9 - 4: Skill matchup": "5,9 - 4: matchup de skill",
-"3.9 - 2: K'Sante favored": "3,9 - 2: a favor do K'Sante",
-"1.9 - 0: Very K'Sante favored": "1,9 - 0: muito a favor do K'Sante",
-"Scores are used to display difficulties more accurately.": "As notas servem para mostrar as dificuldades com mais precisão."
+"Alternative build order/option. You find Additional Information on the related matchup.": "Ordem/opção de build alternativa. Há mais informações na matchup correspondente."
 },
 "nomes": {
 "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/1029.png": "Couraça de Pano",

@@ -299,7 +299,7 @@
     "partes": [
      {
       "tipo": "p",
-      "texto": "Names will have each Champions wiki linked. (Check them for ability cooldowns.) Difficulties will be displayed next to the names.",
+      "texto": "",
       "links": []
      },
      {
@@ -334,36 +334,36 @@
      },
      {
       "tipo": "sub",
-      "texto": "Scores · Relative Difficulty"
+      "texto": " · "
      },
      {
       "tipo": "lista",
       "itens": [
        {
-        "texto": "10 - 8: Very Enemy favored",
+        "texto": "K'Sante: ",
         "links": []
        },
        {
-        "texto": "7.9 - 6: Enemy favored",
+        "texto": ": ",
         "links": []
        },
        {
-        "texto": "5.9 - 4: Skill matchup",
+        "texto": "Names will have each Champions wiki linked. (Check them for ability cooldowns.) Difficulties will be displayed next to the names.: ",
         "links": []
        },
        {
-        "texto": "3.9 - 2: K'Sante favored",
+        "texto": ": ",
         "links": []
        },
        {
-        "texto": "1.9 - 0: Very K'Sante favored",
+        "texto": ": ",
         "links": []
        }
       ]
      },
      {
       "tipo": "p",
-      "texto": "Scores are used to display difficulties more accurately.",
+      "texto": "Scores",
       "links": []
      }
     ]
