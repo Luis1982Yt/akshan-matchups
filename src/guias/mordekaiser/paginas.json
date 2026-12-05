@@ -749,21 +749,12 @@
          null,
          null
         ]
-       },
-       {
-        "id": "3020",
-        "nome": "Sorcerer's Shoes",
-        "estagios": [
-         {
-          "id": "3020",
-          "nome": "Sorcerer's Shoes",
-          "texto": "Buy this if you're snowballing and you don't\nneed any of the boots above."
-         },
-         null,
-         null,
-         null
-        ]
-       },
+       }
+      ]
+     },
+     {
+      "titulo": "Buy this if you're snowballing and you don't\nneed any of the boots above.",
+      "itens": [
        {
         "id": "3009",
         "nome": "Boots of Swiftness",
