@@ -148,12 +148,12 @@
          "itens": [
           {
            "nome": "Doran's Helm",
-           "icone": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/1120.png",
+           "icone": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/item/1120.png",
            "id": "1120"
           },
           {
            "nome": "Health Potion",
-           "icone": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/2003.png",
+           "icone": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/item/2003.png",
            "id": "2003"
           }
          ]
@@ -185,12 +185,12 @@
          "itens": [
           {
            "nome": "Iceborn Gauntlet",
-           "icone": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6662.png",
+           "icone": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/item/6662.png",
            "id": "6662"
           },
           {
            "nome": "Spirit Visage",
-           "icone": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3065.png",
+           "icone": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/item/3065.png",
            "id": "3065"
           }
          ]
@@ -258,12 +258,12 @@
          "itens": [
           {
            "nome": "Hollow Radiance",
-           "icone": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6664.png",
+           "icone": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/item/6664.png",
            "id": "6664"
           },
           {
            "nome": "Sunfire Aegis",
-           "icone": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3068.png",
+           "icone": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/item/3068.png",
            "id": "3068"
           }
          ]
