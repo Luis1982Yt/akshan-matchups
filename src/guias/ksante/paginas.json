@@ -6,17 +6,13 @@
   "blocos": [
    {
     "tipo": "secao",
-    "titulo": "Last Updated:  2026-08-14",
+    "titulo": "Last Updated:  2026-12-11",
     "partes": [
      {
       "tipo": "lista",
       "itens": [
        {
-        "texto": "Updated Core build",
-        "links": []
-       },
-       {
-        "texto": "no longer recommending unending despair",
+        "texto": "Demon smells",
         "links": []
        },
        {
